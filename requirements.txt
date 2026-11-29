@@ -1,0 +1,17 @@
+# Versions the project was run and tested with (Python 3.10).
+# GPU side (TAMU HPRC Grace, A100 40 GB) and CPU tests
+torch==2.14.1
+torchvision
+transformers==5.20.2
+accelerate
+peft                    # StrongREJECT judge (LoRA adapter on google/gemma-2b)
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.1
+opencv-python-headless==5.1.0.95
+pillow==12.3.0
+huggingface_hub==2.5.0
+# plots (heatmaps, meter figure); not needed on Grace, use --plot-only locally
+matplotlib==3.10.9
+# presentation build only
+python-pptx==1.0.2
